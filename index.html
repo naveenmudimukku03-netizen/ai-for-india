@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scriptura AI - Heritage Document Digitization Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-scroll"></i>
+                <h1>Scriptura<span>AI</span></h1>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#demo">Try Demo</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="nav-buttons">
+                <button class="btn-outline" id="loginBtn">
+                    <i class="fas fa-sign-in-alt"></i> Login
+                </button>
+                <button class="btn-primary" id="startFreeBtn">
+                    <i class="fas fa-rocket"></i> Start Free
+                </button>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Transform <span class="highlight">Historical Handwriting</span> into Searchable Digital Heritage</h1>
+                <p class="hero-subtitle">AI-powered platform that converts old manuscripts, letters, and historical documents into editable, searchable digital text.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary btn-lg" id="heroTryBtn">
+                        <i class="fas fa-magic"></i> Try Free Demo
+                    </button>
+                    <button class="btn-outline btn-lg" id="heroVideoBtn">
+                        <i class="fas fa-play-circle"></i> Watch Video
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">10,000+</span>
+                        <span class="stat-label">Pages Digitized</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">95%</span>
+                        <span class="stat-label">OCR Accuracy</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Historical Scripts</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Processing</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-card">
+                    <img src="https://images.unsplash.com/photo-1588668214407-6ea9a6d8c272?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Historical Manuscript">
+                    <div class="ocr-result-overlay">
+                        <div class="ocr-text">
+                            <h4>Original Document</h4>
+                            <p>Historical letter from 1847</p>
+                        </div>
+                        <div class="arrow">
+                            <i class="fas fa-long-arrow-alt-right"></i>
+                        </div>
+                        <div class="ocr-text digital">
+                            <h4>Digital Result</h4>
+                            <p>Searchable, editable text</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Powerful Features for Heritage Preservation</h2>
+                <p class="section-subtitle">Everything you need to digitize, transcribe, and preserve historical documents</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI-Powered OCR</h3>
+                    <p>Specialized models for historical handwriting, medieval scripts, and various languages with up to 95% accuracy.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-image"></i>
+                    </div>
+                    <h3>Multi-Format Support</h3>
+                    <p>Upload images (JPG, PNG, TIFF), PDFs, or even scanned documents. We handle all historical document formats.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Collaborative Editing</h3>
+                    <p>Work with teams of historians, archivists, and volunteers to verify and correct transcriptions together.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Advanced Search</h3>
+                    <p>Search across thousands of documents by date, author, location, or content with semantic search technology.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-download"></i>
+                    </div>
+                    <h3>Multiple Export Formats</h3>
+                    <p>Export as plain text, searchable PDF, TEI XML, ALTO XML, or directly to your database or CMS.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Secure & Private</h3>
+                    <p>Your documents are encrypted and secure. Choose between cloud processing or on-premise deployment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">How Scriptura AI Works</h2>
+                <p class="section-subtitle">Simple four-step process from physical document to digital archive</p>
+            </div>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Upload Your Document</h3>
+                        <p>Scan or photograph your historical document. Our system accepts various formats and automatically enhances image quality.</p>
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>AI Processing</h3>
+                        <p>Our specialized AI models analyze the handwriting, recognize characters, and convert images to digital text with confidence scores.</p>
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Review & Correct</h3>
+                        <p>Review the automatic transcription, make corrections, add annotations, and validate historical accuracy with our editing tools.</p>
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-edit"></i>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Export & Share</h3>
+                        <p>Export in multiple formats, publish to your website, or integrate with your existing archival systems and databases.</p>
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-share-square"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section class="demo" id="demo">
+        <div class="demo-container">
+            <div class="demo-content">
+                <h2>Try Our AI-Powered OCR Demo</h2>
+                <p>Upload a sample historical document and see the magic happen. No registration required.</p>
+                
+                <div class="demo-upload-area" id="demoDropZone">
+                    <div class="upload-icon">
+                        <i class="fas fa-file-archive"></i>
+                    </div>
+                    <h3>Drop Historical Document Here</h3>
+                    <p>Supports JPG, PNG, TIFF, PDF up to 10MB</p>
+                    <button class="btn-primary" id="demoUploadBtn">
+                        <i class="fas fa-folder-open"></i> Choose File
+                    </button>
+                    <input type="file" id="demoFileInput" accept=".jpg,.jpeg,.png,.tiff,.pdf" style="display: none;">
+                </div>
+                
+                <div class="demo-results" id="demoResults" style="display: none;">
+                    <div class="result-split">
+                        <div class="result-original">
+                            <h4><i class="fas fa-image"></i> Original Document</h4>
+                            <img id="demoPreview" alt="Document Preview">
+                        </div>
+                        <div class="result-text">
+                            <h4><i class="fas fa-file-alt"></i> Extracted Text</h4>
+                            <div class="ocr-output" id="demoOcrOutput">
+                                <!-- OCR results will appear here -->
+                            </div>
+                            <div class="result-stats">
+                                <div class="stat-item">
+                                    <span class="stat-label">Confidence:</span>
+                                    <span class="stat-value" id="demoConfidence">92%</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-label">Processing Time:</span>
+                                    <span class="stat-value" id="demoTime">3.2s</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-label">Words:</span>
+                                    <span class="stat-value" id="demoWords">247</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn-primary" id="demoExportBtn">
+                        <i class="fas fa-download"></i> Download Results
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Preserving History with AI Technology</h2>
+                <p class="section-subtitle">We combine cutting-edge artificial intelligence with archival expertise</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Our Mission</h3>
+                    <p>Scriptura AI was founded to address the critical challenge of preserving historical handwritten documents before they deteriorate beyond recovery. Our platform makes centuries of human knowledge accessible, searchable, and usable for researchers, historians, and the public.</p>
+                    
+                    <h3>Who Uses Scriptura AI?</h3>
+                    <div class="user-types">
+                        <div class="user-type">
+                            <i class="fas fa-university"></i>
+                            <span>Libraries & Archives</span>
+                        </div>
+                        <div class="user-type">
+                            <i class="fas fa-landmark"></i>
+                            <span>Museums</span>
+                        </div>
+                        <div class="user-type">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Universities</span>
+                        </div>
+                        <div class="user-type">
+                            <i class="fas fa-users"></i>
+                            <span>Genealogists</span>
+                        </div>
+                        <div class="user-type">
+                            <i class="fas fa-book"></i>
+                            <span>Researchers</span>
+                        </div>
+                        <div class="user-type">
+                            <i class="fas fa-globe"></i>
+                            <span>Cultural Heritage Orgs</span>
+                        </div>
+                    </div>
+                    
+                    <h3>Technology Stack</h3>
+                    <p>Our system combines computer vision, deep learning, natural language processing, and archival science to deliver the most accurate historical document transcription available.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Historical Archive">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-container">
+            <h2>Ready to Digitize Your Historical Collection?</h2>
+            <p>Join hundreds of institutions preserving history with AI. Start with our free tier or schedule a demo.</p>
+            <div class="cta-buttons">
+                <button class="btn-primary btn-xl" id="ctaStartBtn">
+                    <i class="fas fa-play-circle"></i> Start Free Trial
+                </button>
+                <button class="btn-outline btn-xl" id="ctaDemoBtn">
+                    <i class="fas fa-calendar-alt"></i> Schedule Demo
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="logo">
+                    <i class="fas fa-scroll"></i>
+                    <h2>Scriptura<span>AI</span></h2>
+                </div>
+                <p>Transforming historical handwriting into searchable digital heritage with AI technology.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Product</h3>
+                <ul>
+                    <li><a href="#">Features</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">API</a></li>
+                    <li><a href="#">Documentation</a></li>
+                    <li><a href="#">Changelog</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="#">Historical OCR Guide</a></li>
+                    <li><a href="#">Digitization Best Practices</a></li>
+                    <li><a href="#">Case Studies</a></li>
+                    <li><a href="#">Research Papers</a></li>
+                    <li><a href="#">Support Center</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul class="contact-info">
+                    <li><i class="fas fa-envelope"></i> contact@scriptura-ai.com</li>
+                    <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Archive Street, Boston, MA 02115</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Scriptura AI. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+        </div>
+    </footer>
+
+    <!-- Video Modal -->
+    <div class="modal" id="videoModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Scriptura AI in Action</h3>
+                <button class="modal-close" id="closeVideoModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="video-placeholder">
+                    <i class="fas fa-play-circle"></i>
+                    <p>Video demonstration of Scriptura AI</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
